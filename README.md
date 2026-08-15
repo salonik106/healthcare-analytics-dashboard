@@ -51,7 +51,7 @@ The dashboard demonstrates how healthcare survey data can be transformed into an
 
 ## Dashboard Preview
 
-![Healthcare Analytics Dashboard](dashboard_screenshot.png)
+![Healthcare Analytics Dashboard](./dashboard_screenshot.png)
 
 ## Files
 
